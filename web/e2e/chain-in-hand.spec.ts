@@ -1537,15 +1537,29 @@ test("each of the trails' layers opens its row above the trails', with the parts
 /**
  * The trails' light alone of a page that `query` asks for, the chain hidden,
  * after thirty frames on the page's own clock, with the twins on the main
- * line, as the test of the twins' strobe has it.
+ * line, as the test of the twins' strobe has it; and the page in words, for
+ * a test that fails: its light, its clock as it opened and its canvas's size
+ * as the light was read.
  */
-async function trailsAlone(page: Page, query: string): Promise<number> {
+async function trailsAlone(
+  page: Page,
+  query: string,
+): Promise<{ light: number; said: string }> {
   await page.goto(`./?time=4&chain=3&trail=600&${query}`);
   await expect(page.locator("html")).toHaveAttribute("data-webgl", "webgl2");
+  const opened = Number(await page.evaluate("performance.now()"));
   await page.clock.runFor(30 * 16);
   await page.keyboard.press(" ");
   await page.clock.runFor(3 * 16);
-  return lightShown(page);
+  const light = await lightShown(page);
+  const canvas = await page.evaluate<string>(`(() => {
+    const c = document.getElementById("stage");
+    return c.width + "×" + c.height + " drawn, " + c.clientWidth + "×" + c.clientHeight + " shown";
+  })()`);
+  return {
+    light,
+    said: `${String(light)} (the clock at ${String(Math.round(opened))} ms as it opened, the canvas ${canvas})`,
+  };
 }
 
 for (const [target, layers] of [
@@ -1581,15 +1595,25 @@ for (const [target, layers] of [
     // clock: one page first, left
     await trailsAlone(page, "twins=0");
     for (const trails of ["sharp", "layers"]) {
-      for (const [, query] of layers) {
+      for (const [layer, query] of layers) {
         // A quarter of the light, and four times it: the trails' light goes
         // to the screen through a curve that fills, so that on the screen it
         // is 2.4 to 3.1 times as much in the three engines, in CI's image;
         // the twins born round the whole disc, so that they do not lie on
         // one another
         const dim = await trailsAlone(page, `trails=${trails}&${query}0.25`);
-        const bright = await trailsAlone(page, `trails=${trails}&${query}4`);
-        expect(bright).toBeGreaterThan(1.5 * dim);
+        // Firefox in CI now and then draws a page on its clock with part of
+        // its trail, from 3 to 77 in a hundred of it: the brighter case is
+        // read three times and the brightest reading kept, which a light not
+        // applied would still fail, and a failure says every page
+        const bright = [];
+        for (let i = 0; i < 3; i++) {
+          bright.push(await trailsAlone(page, `trails=${trails}&${query}4`));
+        }
+        expect(
+          Math.max(...bright.map((b) => b.light)),
+          `${trails}, ${layer}: at a quarter ${dim.said}; at four times ${bright.map((b) => b.said).join("; ")}`,
+        ).toBeGreaterThan(1.5 * dim.light);
       }
     }
     expect(errors).toEqual([]);
