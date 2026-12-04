@@ -1,0 +1,8 @@
+# Files a tool writes, which GitHub shows collapsed in a pull request's diff.
+
+# The oracle's answers, written by its scripts (physics/README.md).
+physics/fixtures/*.json linguist-generated
+
+# Lock files.
+web/package-lock.json linguist-generated
+physics/oracle/uv.lock linguist-generated
