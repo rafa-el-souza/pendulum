@@ -3752,6 +3752,30 @@ following, a key with the row shut showing the name alone; the tension's
 words and palettes with the T and the address. Looked at on a desktop and
 at 390 px.
 
+## 107. A manual for the piece, and a README in layers
+
+*2026-12-04.* The README no longer describes every control. It says what the
+piece does in six short items, one for each group of the row, and each opens
+that group in a manual, [`docs/manual.md`](manual.md): every control in the
+row's order, its values, its keys and what it does, with a photograph of each
+group's row, taken by `npm run media -- rows`. The README gains what was
+found in the paper, a table of what was measured, each line with its source,
+a tour of the code along one frame, and a paragraph in Portuguese, the one
+exception to tracked text in English. A pull request that adds or changes a
+control changes the manual with it.
+
+**Why.** The README's item on the piece had grown, a sentence a pull request,
+into one paragraph of ninety lines, while what only this project has, the
+paper's errata and the measurements, stood a link away from it.
+
+**Evidence.** The manual's controls, values and keys were written from a
+printout of the registry of parameters (decision 10) and of the row's own
+list, and compared with them again: by a script where the manual keeps the
+registry's names, by hand where it keeps the row's, as for the trails'
+layers. Another script followed the hundred relative links and anchors of
+the two files. The photographs were looked at, at the size the manual shows
+them.
+
 ## Open
 
 - **Dimension.** The first piece is planar; depth may come with later pieces.
