@@ -392,7 +392,7 @@ would share is in [`web/src/core/`](../web/src/core/),
 | `lines.ts` | line segments on bare WebGL2 |
 | `stage.ts`, `view.ts`, `touches.ts` | the canvas, how the world sits on it with the camera, and the fingers |
 | `palettes.ts`, `grounds.ts`, `tension.ts`, `color.ts` | the colours |
-| `parameters.ts`, `controls.ts`, `icons.ts` | the registry of parameters, the row made from it, and its icons |
+| `parameters.ts`, `controls.ts`, `icons.ts`, `css.ts` | the registry of parameters, the row made from it, its icons, and the class names of a CSS Module |
 | `code.ts`, `moment.ts` | a screen in a few letters, and a moment of the chain |
 | `link.ts`, `qr.ts` | the address shared, and shown as a QR code |
 | `routes.ts`, `music.ts` | from what the music says to what it lights; the music's group in the row |
