@@ -2,7 +2,158 @@
 
 Each decision that shapes Pendulum, with its reason and the evidence behind
 it, oldest first. A changed decision gets a new entry that names the one it
-replaces; entries are not rewritten. Questions still open are at the end.
+replaces; entries are not rewritten. An index by theme comes first, and the
+questions still open are at the end.
+
+## Index
+
+The entries by what they are about, each theme oldest first. The last column
+names the later entries that replace something an entry said, in part or in
+whole; the entry itself says what.
+
+**The project, its tools and the site**
+
+| No. | Decision | Date | Replaced, in part or whole, by |
+|---|---|---|---|
+| 1 | [The paper stays out of the repository](#1-the-paper-stays-out-of-the-repository) | 2026-11-15 |  |
+| 3 | [Kept as if public, under the MIT licence](#3-kept-as-if-public-under-the-mit-licence) | 2026-11-15 | [13](#13-the-repository-is-public) |
+| 7 | [One app, no framework](#7-one-app-no-framework) | 2026-11-15 |  |
+| 8 | [Language and tools](#8-language-and-tools) | 2026-11-15 |  |
+| 9 | [How correctness is tested](#9-how-correctness-is-tested) | 2026-11-15 |  |
+| 11 | [A process sized to the project](#11-a-process-sized-to-the-project) | 2026-11-15 |  |
+| 12 | [Hosting: GitHub Pages, on a subdomain of the author's own domain](#12-hosting-github-pages-on-a-subdomain-of-the-authors-own-domain) | 2026-11-15 |  |
+| 13 | [The repository is public](#13-the-repository-is-public) | 2026-11-15 |  |
+| 14 | [Published at the repository's GitHub Pages address first](#14-published-at-the-repositorys-github-pages-address-first) | 2026-11-15 | [55](#55-published-at-the-authors-subdomain) |
+| 30 | [While there is one piece, it opens at the site's root](#30-while-there-is-one-piece-it-opens-at-the-sites-root) | 2026-11-15 |  |
+| 37 | [The first piece is called Pendulum, for now](#37-the-first-piece-is-called-pendulum-for-now) | 2026-11-16 |  |
+| 39 | [The site's icon is a frame of the piece](#39-the-sites-icon-is-a-frame-of-the-piece) | 2026-11-16 |  |
+| 55 | [Published at the author's subdomain](#55-published-at-the-authors-subdomain) | 2026-11-18 |  |
+| 60 | [The browser tests run in Playwright's own image](#60-the-browser-tests-run-in-playwrights-own-image) | 2026-11-18 |  |
+| 84 | [The site counts its visits, without cookies](#84-the-site-counts-its-visits-without-cookies) | 2026-11-21 |  |
+| 107 | [A manual for the piece, and a README in layers](#107-a-manual-for-the-piece-and-a-readme-in-layers) | 2026-12-04 |  |
+
+**The chain: its physics, the hand and time**
+
+| No. | Decision | Date | Replaced, in part or whole, by |
+|---|---|---|---|
+| 2 | [The physics is checked by an oracle in Python, outside the product](#2-the-physics-is-checked-by-an-oracle-in-python-outside-the-product) | 2026-11-15 |  |
+| 4 | [The first piece: the chain in the hand](#4-the-first-piece-the-chain-in-the-hand) | 2026-11-15 |  |
+| 5 | [The physics in the browser: rod tensions on the CPU, RK4 stepped by the tension](#5-the-physics-in-the-browser-rod-tensions-on-the-cpu-rk4-stepped-by-the-tension) | 2026-11-15 |  |
+| 15 | [Time is a parameter, and the frame budget slows it](#15-time-is-a-parameter-and-the-frame-budget-slows-it) | 2026-11-15 | [17](#17-time-starts-at-08-of-real-time) |
+| 17 | [Time starts at 0.8 of real time](#17-time-starts-at-08-of-real-time) | 2026-11-15 |  |
+| 18 | [The hand runs from elastic to firm, on one control](#18-the-hand-runs-from-elastic-to-firm-on-one-control) | 2026-11-15 |  |
+| 19 | [The hand, the time and the controls stay as tried](#19-the-hand-the-time-and-the-controls-stay-as-tried) | 2026-11-15 |  |
+| 28 | [Time can run backwards](#28-time-can-run-backwards) | 2026-11-15 | [57](#57-the-rows-icons-and-names-chosen-from-candidates) |
+| 29 | [Gravity: its strength, down to none, and its direction](#29-gravity-its-strength-down-to-none-and-its-direction) | 2026-11-15 |  |
+| 33 | [The chain starts raised, or in one of the paper's normal modes](#33-the-chain-starts-raised-or-in-one-of-the-papers-normal-modes) | 2026-11-15 | [56](#56-the-start-says-when-it-is-a-saved-moment-and-a-value-with-nothing-to-do-shows-faint), [57](#57-the-rows-icons-and-names-chosen-from-candidates) |
+| 35 | [The chain can be painted by its tension](#35-the-chain-can-be-painted-by-its-tension) | 2026-11-16 | [38](#38-a-saved-moment-carries-the-whole-screen-in-a-short-code), [53](#53-controls-that-did-two-things-are-split-and-the-trails-control-is-how-long-they-last) |
+| 36 | [The pivot can shake, and the chain stands on its head](#36-the-pivot-can-shake-and-the-chain-stands-on-its-head) | 2026-11-16 |  |
+| 65 | [What of the chain is drawn](#65-what-of-the-chain-is-drawn) | 2026-11-19 |  |
+| 80 | [The chain's motion is a module of its own](#80-the-chains-motion-is-a-module-of-its-own) | 2026-11-21 |  |
+| 81 | [The chain's motion changes by events, and is taken whole](#81-the-chains-motion-changes-by-events-and-is-taken-whole) | 2026-11-21 |  |
+
+**The twins**
+
+| No. | Decision | Date | Replaced, in part or whole, by |
+|---|---|---|---|
+| 20 | [Twins are dropped, and time is never slowed for them](#20-twins-are-dropped-and-time-is-never-slowed-for-them) | 2026-11-15 | [51](#51-the-twins-move-in-workers-and-the-chain-is-computed-a-frame-ahead) |
+| 23 | [Palettes for the twins](#23-palettes-for-the-twins) | 2026-11-15 |  |
+| 25 | [How far apart the twins are born](#25-how-far-apart-the-twins-are-born) | 2026-11-15 | [57](#57-the-rows-icons-and-names-chosen-from-candidates) |
+| 43 | [The twins can stay, or fade as chaos carries them off](#43-the-twins-can-stay-or-fade-as-chaos-carries-them-off) | 2026-11-16 | [58](#58-the-twins-open-fading) |
+| 51 | [The twins move in workers, and the chain is computed a frame ahead](#51-the-twins-move-in-workers-and-the-chain-is-computed-a-frame-ahead) | 2026-11-17 | [52](#52-while-the-frames-come-late-the-twins-workers-keep-the-main-lines-4-ms-between-them) |
+| 52 | [While the frames come late, the twins' workers keep the main line's 4 ms between them](#52-while-the-frames-come-late-the-twins-workers-keep-the-main-lines-4-ms-between-them) | 2026-11-18 |  |
+| 58 | [The twins open fading](#58-the-twins-open-fading) | 2026-11-18 |  |
+| 63 | [The twins can be born round the pivot, to a whole turn](#63-the-twins-can-be-born-round-the-pivot-to-a-whole-turn) | 2026-11-19 |  |
+| 64 | [The twins can be held near the chain, or leashed to it](#64-the-twins-can-be-held-near-the-chain-or-leashed-to-it) | 2026-11-19 |  |
+| 92 | [The piece's twins are a module of their own](#92-the-pieces-twins-are-a-module-of-their-own) | 2026-11-22 |  |
+| 104 | [Thirty-six palettes, for the twins and the tension](#104-thirty-six-palettes-for-the-twins-and-the-tension) | 2026-11-23 |  |
+
+**The trails and the light**
+
+| No. | Decision | Date | Replaced, in part or whole, by |
+|---|---|---|---|
+| 6 | [Drawing: WebGL2 only, called directly, without a library](#6-drawing-webgl2-only-called-directly-without-a-library) | 2026-11-15 |  |
+| 21 | [Trails of light behind the tips, fading in simulated time](#21-trails-of-light-behind-the-tips-fading-in-simulated-time) | 2026-11-15 |  |
+| 24 | [The sketch's light on the whole frame, on a key, to compare](#24-the-sketchs-light-on-the-whole-frame-on-a-key-to-compare) | 2026-11-15 | [38](#38-a-saved-moment-carries-the-whole-screen-in-a-short-code) |
+| 26 | [Trails from every mass of the chain, or from its tip](#26-trails-from-every-mass-of-the-chain-or-from-its-tip) | 2026-11-15 | [96](#96-the-trails-are-drawn-in-four-layers-each-a-control-of-its-own) |
+| 27 | [One switch for the twins and the trails](#27-one-switch-for-the-twins-and-the-trails) | 2026-11-15 | [38](#38-a-saved-moment-carries-the-whole-screen-in-a-short-code), [57](#57-the-rows-icons-and-names-chosen-from-candidates) |
+| 41 | [Grounds, more palettes, and scales for the tension's colours](#41-grounds-more-palettes-and-scales-for-the-tensions-colours) | 2026-11-16 | [53](#53-controls-that-did-two-things-are-split-and-the-trails-control-is-how-long-they-last) |
+| 42 | [The trails' light fades to the dark, and can leave a mark](#42-the-trails-light-fades-to-the-dark-and-can-leave-a-mark) | 2026-11-16 |  |
+| 50 | [The trails can be a strobe's, and the twins dust](#50-the-trails-can-be-a-strobes-and-the-twins-dust) | 2026-11-17 | [53](#53-controls-that-did-two-things-are-split-and-the-trails-control-is-how-long-they-last), [96](#96-the-trails-are-drawn-in-four-layers-each-a-control-of-its-own) |
+| 61 | [Dense light can keep its colour](#61-dense-light-can-keep-its-colour) | 2026-11-19 |  |
+| 62 | [Passes over the whole frame are cut to the chain's reach](#62-passes-over-the-whole-frame-are-cut-to-the-chains-reach) | 2026-11-19 |  |
+| 90 | [The piece's drawing is a module of its own, and its trails are drawn in layers](#90-the-pieces-drawing-is-a-module-of-its-own-and-its-trails-are-drawn-in-layers) | 2026-11-22 |  |
+| 91 | [A strobe's trails are kept as curves](#91-a-strobes-trails-are-kept-as-curves) | 2026-11-22 |  |
+| 96 | [The trails are drawn in four layers, each a control of its own](#96-the-trails-are-drawn-in-four-layers-each-a-control-of-its-own) | 2026-11-22 |  |
+| 100 | [A strobe stamps the twins as it stamps the chain, each where it is at the flash](#100-a-strobe-stamps-the-twins-as-it-stamps-the-chain-each-where-it-is-at-the-flash) | 2026-11-22 |  |
+| 102 | [Each layer of the trails has a light of its own, in a row of its own](#102-each-layer-of-the-trails-has-a-light-of-its-own-in-a-row-of-its-own) | 2026-11-23 |  |
+
+**The view, and trails kept as curves**
+
+| No. | Decision | Date | Replaced, in part or whole, by |
+|---|---|---|---|
+| 66 | [The trails are carried to the canvas's new size](#66-the-trails-are-carried-to-the-canvass-new-size) | 2026-11-20 |  |
+| 67 | [The view comes up to 64 times nearer](#67-the-view-comes-up-to-64-times-nearer) | 2026-11-20 |  |
+| 68 | [Trails kept as curves, behind the address](#68-trails-kept-as-curves-behind-the-address) | 2026-11-20 | [91](#91-a-strobes-trails-are-kept-as-curves) |
+| 69 | [Light that has faded no longer counts against the limit](#69-light-that-has-faded-no-longer-counts-against-the-limit) | 2026-11-20 |  |
+| 70 | [The curves can keep more, and a snapshot keeps all its light](#70-the-curves-can-keep-more-and-a-snapshot-keeps-all-its-light) | 2026-11-20 |  |
+| 71 | [Trails kept as curves are the default](#71-trails-kept-as-curves-are-the-default) | 2026-11-20 | [91](#91-a-strobes-trails-are-kept-as-curves) |
+| 72 | [How far the old light stretches, asked by the address](#72-how-far-the-old-light-stretches-asked-by-the-address) | 2026-11-20 |  |
+| 73 | [The zoom in the screen's group](#73-the-zoom-in-the-screens-group) | 2026-11-20 |  |
+
+**The controls and the address**
+
+| No. | Decision | Date | Replaced, in part or whole, by |
+|---|---|---|---|
+| 10 | [One registry of parameters](#10-one-registry-of-parameters) | 2026-11-15 |  |
+| 16 | [Controls are discreet, fade away, and each has a key](#16-controls-are-discreet-fade-away-and-each-has-a-key) | 2026-11-15 |  |
+| 22 | [Controls for the twins and the trails](#22-controls-for-the-twins-and-the-trails) | 2026-11-15 | [53](#53-controls-that-did-two-things-are-split-and-the-trails-control-is-how-long-they-last) |
+| 31 | [The controls wait behind one small button](#31-the-controls-wait-behind-one-small-button) | 2026-11-15 | [54](#54-the-controls-in-two-levels-the-pause-the-light-and-six-groups), [57](#57-the-rows-icons-and-names-chosen-from-candidates) |
+| 32 | [The controls, as the author tried them by hand](#32-the-controls-as-the-author-tried-them-by-hand) | 2026-11-15 |  |
+| 34 | [A moment of the chain is saved in the address](#34-a-moment-of-the-chain-is-saved-in-the-address) | 2026-11-15 | [38](#38-a-saved-moment-carries-the-whole-screen-in-a-short-code), [56](#56-the-start-says-when-it-is-a-saved-moment-and-a-value-with-nothing-to-do-shows-faint) |
+| 38 | [A saved moment carries the whole screen, in a short code](#38-a-saved-moment-carries-the-whole-screen-in-a-short-code) | 2026-11-16 |  |
+| 40 | [The address can be shared, and shown as a QR code](#40-the-address-can-be-shared-and-shown-as-a-qr-code) | 2026-11-16 |  |
+| 53 | [Controls that did two things are split, and the trails' control is how long they last](#53-controls-that-did-two-things-are-split-and-the-trails-control-is-how-long-they-last) | 2026-11-18 | [57](#57-the-rows-icons-and-names-chosen-from-candidates), [96](#96-the-trails-are-drawn-in-four-layers-each-a-control-of-its-own) |
+| 54 | [The controls in two levels: the pause, the light and six groups](#54-the-controls-in-two-levels-the-pause-the-light-and-six-groups) | 2026-11-18 | [57](#57-the-rows-icons-and-names-chosen-from-candidates) |
+| 56 | [The start says when it is a saved moment, and a value with nothing to do shows faint](#56-the-start-says-when-it-is-a-saved-moment-and-a-value-with-nothing-to-do-shows-faint) | 2026-11-18 |  |
+| 57 | [The row's icons and names, chosen from candidates](#57-the-rows-icons-and-names-chosen-from-candidates) | 2026-11-18 | [59](#59-the-button-is-a-pendulum-and-it-swings-where-it-hangs) |
+| 59 | [The button is a pendulum, and it swings where it hangs](#59-the-button-is-a-pendulum-and-it-swings-where-it-hangs) | 2026-11-18 |  |
+| 88 | [The row's controls and keys change the piece by events](#88-the-rows-controls-and-keys-change-the-piece-by-events) | 2026-11-22 |  |
+| 105 | [The palettes in a sheet, each chosen in one touch](#105-the-palettes-in-a-sheet-each-chosen-in-one-touch) | 2026-11-23 |  |
+
+**The music**
+
+| No. | Decision | Date | Replaced, in part or whole, by |
+|---|---|---|---|
+| 44 | [The piece listens to music](#44-the-piece-listens-to-music) | 2026-11-17 | [47](#47-the-music-is-measured-against-all-of-it-heard-then-its-last-six-seconds) |
+| 45 | [The music can come from a tab or the screen, and through a chosen microphone](#45-the-music-can-come-from-a-tab-or-the-screen-and-through-a-chosen-microphone) | 2026-11-17 |  |
+| 46 | [The music lights the chain, its trails and its twins](#46-the-music-lights-the-chain-its-trails-and-its-twins) | 2026-11-17 |  |
+| 47 | [The music is measured against all of it heard, then its last six seconds](#47-the-music-is-measured-against-all-of-it-heard-then-its-last-six-seconds) | 2026-11-17 |  |
+| 48 | [The music's hits, notes and bass line are heard](#48-the-musics-hits-notes-and-bass-line-are-heard) | 2026-11-17 |  |
+| 49 | [The music's effects come as candidates, side by side](#49-the-musics-effects-come-as-candidates-side-by-side) | 2026-11-17 |  |
+| 74 | [The physics takes forces from a record of the music](#74-the-physics-takes-forces-from-a-record-of-the-music) | 2026-11-20 |  |
+| 75 | [The music moves the pivot, or holds the tip](#75-the-music-moves-the-pivot-or-holds-the-tip) | 2026-11-20 |  |
+| 76 | [The music's controls in the row](#76-the-musics-controls-in-the-row) | 2026-11-20 |  |
+| 77 | [The music gives the chain energy, or leans its gravity](#77-the-music-gives-the-chain-energy-or-leans-its-gravity) | 2026-11-20 |  |
+| 78 | [The piece keeps the music's beat](#78-the-piece-keeps-the-musics-beat) | 2026-11-21 |  |
+| 79 | [The music tunes the chain to its bars](#79-the-music-tunes-the-chain-to-its-bars) | 2026-11-21 |  |
+| 82 | [Each of the music's forces is a class of its own](#82-each-of-the-musics-forces-is-a-class-of-its-own) | 2026-11-21 |  |
+| 83 | [The dancing hand follows a choreography](#83-the-dancing-hand-follows-a-choreography) | 2026-11-21 |  |
+| 85 | [The dancing hand's expression and body](#85-the-dancing-hands-expression-and-body) | 2026-11-21 |  |
+| 86 | [The kick is told from the bass by its fall](#86-the-kick-is-told-from-the-bass-by-its-fall) | 2026-11-21 |  |
+| 87 | [The dancing hand lets go, and its figure changes, over the bars](#87-the-dancing-hand-lets-go-and-its-figure-changes-over-the-bars) | 2026-11-21 |  |
+| 89 | [The dance has a row of its own, in the music's group](#89-the-dance-has-a-row-of-its-own-in-the-musics-group) | 2026-11-22 |  |
+
+**Where a frame's time goes**
+
+| No. | Decision | Date | Replaced, in part or whole, by |
+|---|---|---|---|
+| 94 | [A recorder the address can ask for measures where a frame's time goes](#94-a-recorder-the-address-can-ask-for-measures-where-a-frames-time-goes) | 2026-11-22 |  |
+| 95 | [A share of the twins can join its twins' trails into curves where it runs](#95-a-share-of-the-twins-can-join-its-twins-trails-into-curves-where-it-runs) | 2026-11-22 |  |
+| 97 | [The twins' trails are joined into curves where the twins move](#97-the-twins-trails-are-joined-into-curves-where-the-twins-move) | 2026-11-22 |  |
+| 99 | [The window of curves grows on the graphics card a piece at a time](#99-the-window-of-curves-grows-on-the-graphics-card-a-piece-at-a-time) | 2026-11-22 |  |
+| 101 | [The card is asked once whether an image of a kind can be drawn into](#101-the-card-is-asked-once-whether-an-image-of-a-kind-can-be-drawn-into) | 2026-11-22 |  |
+| 103 | [A report's buffers go back to its worker, to be filled again](#103-a-reports-buffers-go-back-to-its-worker-to-be-filled-again) | 2026-11-23 |  |
 
 ## 1. The paper stays out of the repository
 
@@ -3751,6 +3902,37 @@ choosing without stepping the masses, the keys stepping with the sheet
 following, a key with the row shut showing the name alone; the tension's
 words and palettes with the T and the address. Looked at on a desktop and
 at 390 px.
+
+## 107. A manual for the piece, and a README in layers
+
+*2026-12-04.* The README no longer describes every control. It says what the
+piece does in six short items, one for each group of the row, and each opens
+that group in a manual, [`docs/manual.md`](manual.md): every control in the
+row's order, its values, its keys and what it does, with a photograph of each
+group's row, taken by `npm run media -- rows`, then what each control writes
+in the address and what the address alone can ask. A page on sharing,
+[`docs/sharing.md`](sharing.md), says how to share a view, what a link
+carries and what it does not, and has views to try. The README gains what
+was found in the paper, a table of what was measured, each line with its
+source, a tour of the code along one frame, a line on sharing a view, and a
+paragraph in Portuguese, the one exception to tracked text in English. A
+pull request that adds or changes a control changes the manual with it.
+
+**Why.** The README's item on the piece had grown, a sentence a pull request,
+into one paragraph of ninety lines, while what only this project has, the
+paper's errata and the measurements, stood a link away from it.
+
+**Evidence.** A unit test reads every address the README, the manual and
+the page on sharing publish, and every piece of one they write, as the piece
+reads them,
+and fails on a key the piece does not know, on a value a control does not
+have, and on a control the manual does not name. The manual's controls,
+values and keys were written from a printout of the registry of parameters
+(decision 10) and of the row's own list, and what each control writes in the
+address from the code that writes it. Each view to try was opened and looked
+at, some seconds in; the photographs, at the size the manual shows them; and
+both files as GitHub draws them, on a desktop and at a phone's width. A
+script followed their relative links and anchors.
 
 ## Open
 

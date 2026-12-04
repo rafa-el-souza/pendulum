@@ -8,7 +8,8 @@ repository.
 
 A portfolio project: interactive browser pieces built on one paper, checked
 equation by equation (`physics/`). Every tracked file, commit and pull request
-is written for a reader assessing the work. Tracked text is in English.
+is written for a reader assessing the work. Tracked text is in English; the
+README's one paragraph in Portuguese is the exception.
 
 ## Decisions
 
@@ -28,6 +29,9 @@ is written for a reader assessing the work. Tracked text is in English.
 - Commit subjects: `type(scope): what now exists, as a sentence` (`feat`,
   `fix`, `docs`, `test`, `build`, `ci`, `chore`, `refactor`). No co-author
   trailers.
+- A pull request that adds or changes a control of a piece changes
+  `docs/manual.md` with it, and takes the photograph of its row again, from
+  a local build: `npm run media -- <site> rows`.
 - Pull request bodies follow `.github/pull_request_template.md`.
 - A session merges its own pull request once CI is green, with a merge commit,
   and never merges red.
