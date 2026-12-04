@@ -50,10 +50,10 @@ line of the photograph: the pause, the light, and six groups.
 
 The first two icons act on the whole piece:
 
-| Control | Key | What it does |
-|---|---|---|
-| Pause | `Space` | Stops the motion and starts it again. |
-| Light of the twins and trails | `L` | Puts out the twins and the trails, leaving the chain alone, and lights them again. |
+| Control and key | What it does |
+|---|---|
+| **Pause**<br>`Space` | Stops the motion and starts it again. |
+| **Light of the twins and trails**<br>`L` | Puts out the twins and the trails, leaving the chain alone, and lights them again. |
 
 Every value and switch is written in the page's address as it changes, so
 that any view can be shared: see [The address](#the-address).
@@ -62,28 +62,28 @@ that any view can be shared: see [The address](#the-address).
 
 <img src="media/row-time.webp" width="412" alt="The row with the group of time and the start open above it: six icons.">
 
-| Control | Keys | Values | What it does |
-|---|---|---|---|
-| Start again | `R` | | The chain starts again from the start chosen below, or from the saved moment. |
-| Save this moment | `S` | | Writes this moment into the address, with the whole screen around it. The address opens again as it was, under a title that names it and the minute it was saved. |
-| Start | `N` `M` | side · mode 1 to mode 4 | Where the chain starts: raised to one side and let go, or at rest in one of the paper's four lowest normal modes, the shapes in which it swings without changing its form. While a moment is saved, the control says so, and stepping it forgets the moment. |
-| Amplitude of the mode | `J` `K` | ±2° to ±180°, opening at ±30° | How far a chain started in a mode swings. Small, it keeps the mode's shape and its twins stay together; large, the shape breaks up and the fan opens. |
-| Run time backwards | `B` | | Time runs backwards, and the twins' fan closes again towards the hair it was born as, as far as chaos allows. Pressed again, or once the chain is grabbed, time runs forwards. |
-| Speed of time | `←` `→`, or `[` `]` | ×0.1 to ×4, opening at ×0.8 | From a tenth of real time to four times it. |
+| Control and keys | Values, and what it does |
+|---|---|
+| **Start again**<br>`R` | The chain starts again from the start chosen below, or from the saved moment. |
+| **Save this moment**<br>`S` | Writes this moment into the address, with the whole screen around it. The address opens again as it was, under a title that names it and the minute it was saved. |
+| **Start**<br>`N` `M` | side · mode 1 to mode 4.<br>Where the chain starts: raised to one side and let go, or at rest in one of the paper's four lowest normal modes, the shapes in which it swings without changing its form. While a moment is saved, the control says so, and stepping it forgets the moment. |
+| **Amplitude of the mode**<br>`J` `K` | ±2° to ±180°, opening at ±30°.<br>How far a chain started in a mode swings. Small, it keeps the mode's shape and its twins stay together; large, the shape breaks up and the fan opens. |
+| **Run time backwards**<br>`B` | Time runs backwards, and the twins' fan closes again towards the hair it was born as, as far as chaos allows. Pressed again, or once the chain is grabbed, time runs forwards. |
+| **Speed of time**<br>`←` `→`, or `[` `]` | ×0.1 to ×4, opening at ×0.8.<br>From a tenth of real time to four times it. |
 
 ## The chain
 
 <img src="media/row-chain.webp" width="400" alt="The row with the chain's group open above it: seven icons.">
 
-| Control | Keys | Values | What it does |
-|---|---|---|---|
-| Number of masses | `↓` `↑`, or `-` `+` | 1 · 2 · 3 · 4 · 6 · 8 · 12 · 16 · 24 · 32 · 48 · 64 · 96 · 128 · 192 · 256 · 384 · 512, opening at 2 | From a single pendulum to a rope. It changes while the chain moves. |
-| Firmness of the hand | `,` `.` | five steps, opening at the firmest | The hand that holds the chain, from a rubber band to a firm grip. |
-| Strength of gravity | `Q` `E` | none · Pluto's · the Moon's · Mars's · Earth's · Jupiter's | From 0 to 24.79 m/s², opening at Earth's 9.81. |
-| Direction of gravity | `A` `D` | every 15°, all the way round | Which way gravity points. |
-| Shake of the pivot | `C` `V` | still · 800 Hz · 1200 Hz · 1600 Hz | The pivot shakes a millimetre either way along gravity's line, and the chain stands on its head, as Kapitza's pendulum does: up to twelve masses; from sixteen, the shake takes the chain apart. |
-| Colours of the tension | `T`, and `Y` for the palette | the chain's own colour, or the tension in one of [thirty-six palettes](#the-palettes) | Paints each rod by how hard it pulls against the weight it holds. In heat, the palette it opens with: warm where the chain is pulled hard, at the bottom of a swing or in a whip's crack, blue where it goes slack, and violet where a rod pushes, which a chain of links could not do. |
-| What of the chain is drawn | `Shift` `↓` `↑` | whole · rods · masses · none | The chain drawn whole, as its rods alone, as its masses alone, or not at all, while everything it leaves is drawn as before. Hidden rods show only as the music lights them. |
+| Control and keys | Values, and what it does |
+|---|---|
+| **Number of masses**<br>`↓` `↑`, or `-` `+` | 1 · 2 · 3 · 4 · 6 · 8 · 12 · 16 · 24 · 32 · 48 · 64 · 96 · 128 · 192 · 256 · 384 · 512, opening at 2.<br>From a single pendulum to a rope. It changes while the chain moves. |
+| **Firmness of the hand**<br>`,` `.` | five steps, opening at the firmest.<br>The hand that holds the chain, from a rubber band to a firm grip. |
+| **Strength of gravity**<br>`Q` `E` | none · Pluto's · the Moon's · Mars's · Earth's · Jupiter's.<br>From 0 to 24.79 m/s², opening at Earth's 9.81. |
+| **Direction of gravity**<br>`A` `D` | every 15°, all the way round.<br>Which way gravity points. |
+| **Shake of the pivot**<br>`C` `V` | still · 800 Hz · 1200 Hz · 1600 Hz.<br>The pivot shakes a millimetre either way along gravity's line, and the chain stands on its head, as Kapitza's pendulum does: up to twelve masses; from sixteen, the shake takes the chain apart. |
+| **Colours of the tension**<br>`T`, and `Y` for the palette | the chain's own colour, or the tension in one of [thirty-six palettes](#the-palettes).<br>Paints each rod by how hard it pulls against the weight it holds. In heat, the palette it opens with: warm where the chain is pulled hard, at the bottom of a swing or in a whip's crack, blue where it goes slack, and violet where a rod pushes, which a chain of links could not do. |
+| **What of the chain is drawn**<br>`Shift` `↓` `↑` | whole · rods · masses · none.<br>The chain drawn whole, as its rods alone, as its masses alone, or not at all, while everything it leaves is drawn as before. Hidden rods show only as the music lights them. |
 
 ## The twins
 
@@ -93,15 +93,15 @@ The twins are copies of the chain, born a hair apart as it is let go. Each
 obeys the same equations, and chaos carries them away from it and from one
 another: the fan they open is how far a small difference has grown.
 
-| Control | Keys | Values | What it does |
-|---|---|---|---|
-| Number of twins | `9` `0` | 0 · 64 · 512 · 4 096, opening at 512 | How many are born. The device's cores carry them side by side; when they cannot carry them all, the control shows how many they carry. |
-| How far apart the twins are born | `3` `4` | 1 nm to 10 cm at the tip of a chain a metre long, by tens, opening at 1 mm; then 15° to 360° round the pivot | However close they are born, the fan opens: each power of ten closer only delays it. |
-| Life of the twins | `P` | stay · fade · held · leashed | **Fade**, as the piece opens: each twin fades as chaos carries it off, and is born again on the chain, so that they come out of it as a plume. **Stay**: they stay, a cloud over the whole disc once the fan has opened. **Held**: they are held near the chain, a thin blade, and the control tells how often their differences double. **Leashed**: each is leashed to the chain, a cloud that swells where the motion is most chaotic. |
-| How near the twins are held | `Shift` `3` `4` | 5 cm to 40 cm, opening at 20 cm | How wide the blade may grow while the twins are held, or the slack of the leash. Faint while they fade or stay, where it has nothing to do. |
-| Look of the twins | `Shift` `P` | chains · dust | As chains, or as dust: each twin its tip alone, a point of light. |
-| Colours of the twins | `5` `6` | [thirty-six palettes](#the-palettes), opening with dusk | The palette that colours the twins and their trails, by each twin's place in the fan. |
-| When dense light turns white | `Shift` `5` `6` | at once · late · later · never, opening at later | How long the twins' light keeps its colour where many of them cross before it turns white. |
+| Control and keys | Values, and what it does |
+|---|---|
+| **Number of twins**<br>`9` `0` | 0 · 64 · 512 · 4&nbsp;096, opening at 512.<br>How many are born. The device's cores carry them side by side; when they cannot carry them all, the control shows how many they carry. |
+| **How far apart the twins are born**<br>`3` `4` | 1 nm to 10 cm at the tip of a chain a metre long, by tens, opening at 1 mm; then 15° to 360° round the pivot.<br>However close they are born, the fan opens: each power of ten closer only delays it. |
+| **Life of the twins**<br>`P` | stay · fade · held · leashed.<br>**Fade**, as the piece opens: each twin fades as chaos carries it off, and is born again on the chain, so that they come out of it as a plume. **Stay**: they stay, a cloud over the whole disc once the fan has opened. **Held**: they are held near the chain, a thin blade, and the control tells how often their differences double. **Leashed**: each is leashed to the chain, a cloud that swells where the motion is most chaotic. |
+| **How near the twins are held**<br>`Shift` `3` `4` | 5 cm to 40 cm, opening at 20 cm.<br>How wide the blade may grow while the twins are held, or the slack of the leash. Faint while they fade or stay, where it has nothing to do. |
+| **Look of the twins**<br>`Shift` `P` | chains · dust.<br>As chains, or as dust: each twin its tip alone, a point of light. |
+| **Colours of the twins**<br>`5` `6` | [thirty-six palettes](#the-palettes), opening with dusk.<br>The palette that colours the twins and their trails, by each twin's place in the fan. |
+| **When dense light turns white**<br>`Shift` `5` `6` | at once · late · later · never, opening at later.<br>How long the twins' light keeps its colour where many of them cross before it turns white. |
 
 ### The palettes
 
@@ -124,14 +124,14 @@ first control says how long that light lasts. The four after it are the
 trails' **layers**: each is lit while it is drawn, and opens two controls of
 its own, the parts it comes from and its light.
 
-| Control | Keys | Values | What it does |
-|---|---|---|---|
-| How long the trails last | `7` `8` | off · 0.5 s · 1 s · 2.5 s · 10 s · mark · stays, opening at 2.5 s | The time in which a trail loses half its light. **Mark**: the trails fade as they do at 2.5 s, and the brightest piece of trail drawn at every point stays under them. **Stays**: nothing fades. |
-| The chain's lines | `1` `2` | off · tip · masses · rods · whole, opening at tip | Which parts of the chain draw lines along their paths: its tip; every mass, a ribbon; its rods, a veil; or all of it. |
-| The chain's strobe | `Shift` `7` `8` | off · tip · masses · rods · whole | Which parts of the chain a strobe stamps at even times of the motion, or on the music's kicks while it plays. |
-| The twins' lines | `Shift` `1` `2` | off · tips, opening at tips | Whether each twin's tip draws a line along its path. |
-| The twins' strobe | `Shift` `9` `0` | off · tips · masses · rods · whole | Which parts of each twin the strobe stamps, each where it is at the flash. |
-| The light of a layer | | ×0.25 to ×4 in nine steps, opening at ×1 | How bright the layer is drawn. Each layer has its own. |
+| Control and keys | Values, and what it does |
+|---|---|
+| **How long the trails last**<br>`7` `8` | off · 0.5 s · 1 s · 2.5 s · 10 s · mark · stays, opening at 2.5 s.<br>The time in which a trail loses half its light. **Mark**: the trails fade as they do at 2.5 s, and the brightest piece of trail drawn at every point stays under them. **Stays**: nothing fades. |
+| **The chain's lines**<br>`1` `2` | off · tip · masses · rods · whole, opening at tip.<br>Which parts of the chain draw lines along their paths: its tip; every mass, a ribbon; its rods, a veil; or all of it. |
+| **The chain's strobe**<br>`Shift` `7` `8` | off · tip · masses · rods · whole.<br>Which parts of the chain a strobe stamps at even times of the motion, or on the music's kicks while it plays. |
+| **The twins' lines**<br>`Shift` `1` `2` | off · tips, opening at tips.<br>Whether each twin's tip draws a line along its path. |
+| **The twins' strobe**<br>`Shift` `9` `0` | off · tips · masses · rods · whole.<br>Which parts of each twin the strobe stamps, each where it is at the flash. |
+| **The light of a layer** | ×0.25 to ×4 in nine steps, opening at ×1.<br>How bright the layer is drawn. Each layer has its own. |
 
 The recent trails are kept as curves and drawn anew, as fine as they were
 drawn, however near the view comes or large the window grows. A mark is
@@ -146,12 +146,12 @@ The piece can listen to music and answer it. `W` opens the group, which shows
 what it hears and, once it is sure of it, the music's tempo. The sound is
 analysed on the device and goes nowhere.
 
-| Control | Values | What it does |
-|---|---|---|
-| Microphone · File · Sound of a tab or the screen · Demo beat | | Where the sound comes from. The sound of a tab or of the whole screen is offered in desktop Chrome and Edge; the demo beat is one the piece makes itself. |
-| What the music does | fifteen modes, below, opening at light | How the piece answers. |
-| How strongly the music acts | five steps, opening at the middle | The size of the answer. |
-| The dance | its own row, below | Lit while the music dances the chain. |
+| Control | Values, and what it does |
+|---|---|
+| **Microphone · File · Sound of a tab or the screen · Demo beat** | Where the sound comes from. The sound of a tab or of the whole screen is offered in desktop Chrome and Edge; the demo beat is one the piece makes itself. |
+| **What the music does** | fifteen modes, below, opening at light.<br>How the piece answers. |
+| **How strongly the music acts** | five steps, opening at the middle.<br>The size of the answer. |
+| **The dance** | its own row, below.<br>Lit while the music dances the chain. |
 
 The modes are candidates side by side: **light** is the first, and each of
 the others changes one thing of it.
@@ -202,14 +202,14 @@ dance mode moves.
 
 <img src="media/row-screen.webp" width="400" alt="The row with the screen's group open above it: six icons.">
 
-| Control | Keys | Values | What it does |
-|---|---|---|---|
-| Zoom | `Z` nearer, `X` farther | ×1 to ×64 | The view about the middle of the screen. The wheel and a pinch reach any zoom between, about the pointer. |
-| The whole view | `Shift` `X` | | Back to the whole view at once. |
-| Colour of the ground | `U` `I` | night · slate · navy · indigo · plum · wine · rust · espresso · olive · forest · teal | One of eleven dark grounds, each with a chain's colour to go with it. |
-| The sketch's light | `G` | | Passes the whole frame through the light of the first sketch, to compare. |
-| Share this page's address | `H` | | Opens the device's own sheet for sharing, with the address of the view as it is; where the device has none, copies the address. |
-| QR code of this page's address | `O` | | Shows the address as a QR code, to open the view on a phone. |
+| Control and keys | Values, and what it does |
+|---|---|
+| **Zoom**<br>`Z` nearer, `X` farther | ×1 to ×64.<br>The view about the middle of the screen. The wheel and a pinch reach any zoom between, about the pointer. |
+| **The whole view**<br>`Shift` `X` | Back to the whole view at once. |
+| **Colour of the ground**<br>`U` `I` | night · slate · navy · indigo · plum · wine · rust · espresso · olive · forest · teal.<br>One of eleven dark grounds, each with a chain's colour to go with it. |
+| **The sketch's light**<br>`G` | Passes the whole frame through the light of the first sketch, to compare. |
+| **Share this page's address**<br>`H` | Opens the device's own sheet for sharing, with the address of the view as it is; where the device has none, copies the address. |
+| **QR code of this page's address**<br>`O` | Shows the address as a QR code, to open the view on a phone. |
 
 ## The address
 
