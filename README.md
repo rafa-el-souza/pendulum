@@ -219,7 +219,7 @@ every page in three browser engines, and a secret scan of every commit. On
 | [`docs/performance.md`](docs/performance.md) | what a frame has to fit, how to measure it on a device, and what each change to speed it up gave |
 | [`docs/decisions.md`](docs/decisions.md) | the decisions, indexed by theme, with their reasons and evidence, and the open questions |
 | `docs/media/` | the README's pictures and the manual's, taken from the site by `web/scripts/readme-media.ts` |
-| `.github/` | CI and the pull request template |
+| `.github/` | CI, the pull request template and the monthly dependency updates |
 | `.githooks/` | the pre-commit secret scan |
 | [`CLAUDE.md`](CLAUDE.md) | the rules the sessions that build Pendulum follow |
 

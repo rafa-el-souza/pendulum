@@ -35,6 +35,8 @@ README's one paragraph in Portuguese is the exception.
 - Pull request bodies follow `.github/pull_request_template.md`.
 - A session merges its own pull request once CI is green, with a merge commit,
   and never merges red.
+- A session that finds a pull request of Dependabot's green merges it; red,
+  it reads why, and fixes or closes it.
 - Automated code review runs only on changes the author names, or on a change
   a session judges critical and proposes for review (what, how, at what cost)
   once the author approves.
