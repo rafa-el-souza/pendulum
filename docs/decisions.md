@@ -31,6 +31,7 @@ whole; the entry itself says what.
 | 60 | [The browser tests run in Playwright's own image](#60-the-browser-tests-run-in-playwrights-own-image) | 2026-11-18 |  |
 | 84 | [The site counts its visits, without cookies](#84-the-site-counts-its-visits-without-cookies) | 2026-11-21 |  |
 | 107 | [A manual for the piece, and a README in layers](#107-a-manual-for-the-piece-and-a-readme-in-layers) | 2026-12-04 |  |
+| 109 | [A link to the site shows a picture, and dependencies are updated once a month](#109-a-link-to-the-site-shows-a-picture-and-dependencies-are-updated-once-a-month) | 2026-12-04 |  |
 
 **The chain: its physics, the hand and time**
 
@@ -3933,6 +3934,39 @@ address from the code that writes it. Each view to try was opened and looked
 at, some seconds in; the photographs, at the size the manual shows them; and
 both files as GitHub draws them, on a desktop and at a phone's width. A
 script followed their relative links and anchors.
+
+## 109. A link to the site shows a picture, and dependencies are updated once a month
+
+*2026-12-04.* Where a link to the site is shared, it shows a card: the
+page's title and description, and a picture of the piece, the fan of 4 096
+twins six seconds after the start, 1280 by 640 pixels, as PNG. The page names
+the picture by its whole address, and the file is published with the site,
+from `web/public/`; `npm run media -- preview` takes it again. The
+repository's own card on GitHub shows the same picture.
+
+Dependabot proposes updates once a month, grouped: one pull request at most
+for each of the web app's packages, the oracle's Python packages and the
+workflows' actions. A release is proposed a week after it is published, and
+a major version never: moving to one is a decision of its own. Playwright
+stays out, since its version is also the tag of the image CI runs the
+browser tests in (decision 60), and so do TypeScript's minor versions, while
+typescript-eslint accepts 6.0 at most (decision 8). A session that finds one
+of these pull requests green merges it; red, it reads why, and fixes or
+closes it. `.gitattributes` marks the oracle's fixtures and the lock files
+as generated, so that a pull request's diff shows them collapsed.
+
+**Why.** A bare link said nothing of what the piece looks like. The actions
+are pinned by commit and the packages by lock files, so nothing moves them
+unless something proposes it; once a month, in few pull requests, is what a
+project worked on in bursts takes in without leaving them to pile up. The
+week's wait gives a hijacked publish time to be pulled before it reaches the
+repository.
+
+**Evidence.** A unit test reads the page's tags: the card's title and
+description are the page's own, the picture's address is the site's, and its
+size is the one the file's header says. The built site carries the tags, and
+the file as it is. The monthly interval and the rule against major versions
+were read in Dependabot's options reference.
 
 ## Open
 

@@ -119,7 +119,7 @@ in [`physics/`](physics/README.md).
 | The main line's time a frame, with 4&nbsp;096 twins | from 6.0 to 1.7 ms, once the workers join the twins' trails into curves | [decision 97](docs/decisions.md#97-the-twins-trails-are-joined-into-curves-where-the-twins-move) |
 | Full garbage collections in 41&nbsp;s, with 4&nbsp;096 twins | from 81 to 3, and late frames from 10 to none, once the workers fill their buffers again | [decision 103](docs/decisions.md#103-a-reports-buffers-go-back-to-its-worker-to-be-filled-again) |
 | The trails drawn anew in another view | within 0.01% of the light of the image kept frame by frame | [decision 68](docs/decisions.md#68-trails-kept-as-curves-behind-the-address) |
-| The tests CI runs | 402 of the oracle, 1&nbsp;014 of the app's units, and 270 in three browser engines | [`ci.yml`](.github/workflows/ci.yml) |
+| The tests CI runs | 402 of the oracle, 1&nbsp;018 of the app's units, and 270 in three browser engines | [`ci.yml`](.github/workflows/ci.yml) |
 
 The frame's times are from a desktop with a graphics card, the energy and the
 evaluation from two cores of a 2020 laptop processor; each decision says how
@@ -219,7 +219,7 @@ every page in three browser engines, and a secret scan of every commit. On
 | [`docs/performance.md`](docs/performance.md) | what a frame has to fit, how to measure it on a device, and what each change to speed it up gave |
 | [`docs/decisions.md`](docs/decisions.md) | the decisions, indexed by theme, with their reasons and evidence, and the open questions |
 | `docs/media/` | the README's pictures and the manual's, taken from the site by `web/scripts/readme-media.ts` |
-| `.github/` | CI and the pull request template |
+| `.github/` | CI, the pull request template and the monthly dependency updates |
 | `.githooks/` | the pre-commit secret scan |
 | [`CLAUDE.md`](CLAUDE.md) | the rules the sessions that build Pendulum follow |
 
@@ -254,7 +254,9 @@ Playwright's own image of the same version, which has them.
 
 `npm run media` takes the pictures at the top of this README again, from the
 published site, into `docs/media/`; `npm run media -- fan` takes one.
-`npm run media -- rows` takes the manual's photographs of the controls.
+`npm run media -- rows` takes the manual's photographs of the controls, and
+`npm run media -- preview` the picture a link to the site shows, into
+`web/public/`.
 
 ## Privacy
 
