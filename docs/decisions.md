@@ -3752,6 +3752,37 @@ following, a key with the row shut showing the name alone; the tension's
 words and palettes with the T and the address. Looked at on a desktop and
 at 390 px.
 
+## 107. A manual for the piece, and a README in layers
+
+*2026-12-04.* The README no longer describes every control. It says what the
+piece does in six short items, one for each group of the row, and each opens
+that group in a manual, [`docs/manual.md`](manual.md): every control in the
+row's order, its values, its keys and what it does, with a photograph of each
+group's row, taken by `npm run media -- rows`, then what each control writes
+in the address and what the address alone can ask. A page on sharing,
+[`docs/sharing.md`](sharing.md), says how to share a view, what a link
+carries and what it does not, and has views to try. The README gains what
+was found in the paper, a table of what was measured, each line with its
+source, a tour of the code along one frame, a line on sharing a view, and a
+paragraph in Portuguese, the one exception to tracked text in English. A
+pull request that adds or changes a control changes the manual with it.
+
+**Why.** The README's item on the piece had grown, a sentence a pull request,
+into one paragraph of ninety lines, while what only this project has, the
+paper's errata and the measurements, stood a link away from it.
+
+**Evidence.** A unit test reads every address the README, the manual and
+the page on sharing publish, and every piece of one they write, as the piece
+reads them,
+and fails on a key the piece does not know, on a value a control does not
+have, and on a control the manual does not name. The manual's controls,
+values and keys were written from a printout of the registry of parameters
+(decision 10) and of the row's own list, and what each control writes in the
+address from the code that writes it. Each view to try was opened and looked
+at, some seconds in; the photographs, at the size the manual shows them; and
+both files as GitHub draws them, on a desktop and at a phone's width. A
+script followed their relative links and anchors.
+
 ## Open
 
 - **Dimension.** The first piece is planar; depth may come with later pieces.

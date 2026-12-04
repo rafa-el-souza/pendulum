@@ -6,8 +6,12 @@
 // Chromium, a frame at a time on the page's own clock, so that a slow machine
 // draws them as smoothly as a fast one, and written as WebP by the browser's
 // own encoder. The page is told it has eight cores, so that its workers carry
-// the twins a desktop's would. Writes the pictures to ../docs/media/.
-// Run: npm run media [-- <site>] [-- <names>], as "npm run media -- swing fan".
+// the twins a desktop's would. And the manual's photographs (docs/manual.md):
+// the row of controls with each of its groups open, as a visitor's pointer
+// opens them, twice as fine as the screen, so that the icons read. Writes the
+// pictures to ../docs/media/.
+// Run: npm run media [-- <site>] [-- <names>], as "npm run media -- swing fan";
+// "npm run media -- rows" takes the manual's photographs alone.
 
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 
@@ -56,6 +60,33 @@ const STILLS: readonly Still[] = [
   { name: "tension", query: "?twins=0&tension=1&n=3&trail=10", seconds: 6 },
 ];
 
+/** A photograph of the row of controls, for the manual: the icons a pointer clicks in turn once the row is open, by their names. */
+interface Row {
+  readonly name: string;
+  readonly opens: readonly string[];
+}
+
+/** The screen the row is photographed on, and how many of the picture's pixels go to one of the screen's. */
+const ROW_SCREEN: Size = { width: 800, height: 450 };
+const ROW_FINENESS = 2;
+/** The screen kept around the controls, in its pixels. */
+const ROW_MARGIN = 12;
+
+const ROWS: readonly Row[] = [
+  // the row, a group's row above it, and a value with its − and +
+  { name: "row", opens: ["The chain", "Number of masses"] },
+  { name: "row-time", opens: ["Time and the start"] },
+  { name: "row-chain", opens: ["The chain"] },
+  { name: "row-twins", opens: ["The twins"] },
+  // the sheet of the thirty-six palettes
+  { name: "row-palettes", opens: ["The twins", "Colours of the twins"] },
+  // a layer of the trails, with its parts and its light
+  { name: "row-trails", opens: ["The trails", "The chain's lines"] },
+  { name: "row-music", opens: ["Music"] },
+  { name: "row-dance", opens: ["Music", "The dance"] },
+  { name: "row-screen", opens: ["The screen"] },
+];
+
 /** The piece's ground, from the design tokens, as the pages have it. */
 const GROUND = (() => {
   const css = readFileSync(
@@ -75,8 +106,12 @@ async function open(
   browser: Browser,
   query: string,
   size: Size,
+  fineness = 1,
 ): Promise<Page> {
-  const page = await browser.newPage({ viewport: size, deviceScaleFactor: 1 });
+  const page = await browser.newPage({
+    viewport: size,
+    deviceScaleFactor: fineness,
+  });
   page.on("pageerror", (error) => {
     errors.push(`${query}: ${error.message}`);
   });
@@ -326,6 +361,79 @@ async function still(
   await page.close();
 }
 
+/**
+ * A photograph of the row of controls: the chain alone at its start, the
+ * pointer brought to the button in the corner, which opens the row, then to
+ * each icon of `opens` in turn; and the part of the screen the controls take,
+ * with a margin.
+ */
+async function row(
+  browser: Browser,
+  encoder: Page,
+  { name, opens }: Row,
+): Promise<void> {
+  const page = await open(
+    browser,
+    "?twins=0&trail=0",
+    ROW_SCREEN,
+    ROW_FINENESS,
+  );
+  await run(page, 3);
+  const launcher = page.getByRole("button", { name: "Controls", exact: true });
+  const at = await launcher.boundingBox();
+  if (at === null) throw new Error("the controls' button is not on the page");
+  // the pointer moves over the stage, which brings the button into sight,
+  // and rests on it, which keeps the controls in sight
+  await page.mouse.move(at.x + at.width / 2 - 40, at.y + at.height / 2);
+  await page.mouse.move(at.x + at.width / 2, at.y + at.height / 2);
+  await launcher.click();
+  for (const label of opens) {
+    await page
+      .locator("#controls")
+      .getByRole("button", { name: label, exact: true })
+      .click();
+    await run(page, 2);
+  }
+  // the pointer back on the corner's button, off the icon it clicked last
+  await page.mouse.move(at.x + at.width / 2, at.y + at.height / 2);
+  // the controls come into sight over a moment of real time
+  await page.waitForTimeout(600);
+  const seen = await page.evaluate(() => {
+    let left = Infinity;
+    let top = Infinity;
+    let right = -Infinity;
+    let bottom = -Infinity;
+    const controls = document.getElementById("controls");
+    for (const element of controls?.querySelectorAll("*") ?? []) {
+      if (!element.checkVisibility({ opacityProperty: true })) continue;
+      const box = element.getBoundingClientRect();
+      if (box.width === 0 || box.height === 0) continue;
+      left = Math.min(left, box.left);
+      top = Math.min(top, box.top);
+      right = Math.max(right, box.right);
+      bottom = Math.max(bottom, box.bottom);
+    }
+    return { left, top, right, bottom };
+  });
+  const x = Math.max(0, Math.floor(seen.left) - ROW_MARGIN);
+  const y = Math.max(0, Math.floor(seen.top) - ROW_MARGIN);
+  const clip = {
+    x,
+    y,
+    width: Math.min(ROW_SCREEN.width, Math.ceil(seen.right) + ROW_MARGIN) - x,
+    height:
+      Math.min(ROW_SCREEN.height, Math.ceil(seen.bottom) + ROW_MARGIN) - y,
+  };
+  writeFileSync(
+    new URL(`${name}.webp`, OUT),
+    await webp(encoder, await page.screenshot({ clip })),
+  );
+  console.log(
+    `${name}.webp: ${String(clip.width)} × ${String(clip.height)}, ${opens.join(", ")}`,
+  );
+  await page.close();
+}
+
 mkdirSync(OUT, { recursive: true });
 const browser = await chromium.launch();
 const encoder = await browser.newPage();
@@ -334,5 +442,8 @@ const asked = (name: string): boolean =>
 if (asked("swing")) await hero(browser, encoder);
 for (const one of STILLS)
   if (asked(one.name)) await still(browser, encoder, one);
+for (const one of ROWS)
+  if (asked(one.name) || NAMES.includes("rows"))
+    await row(browser, encoder, one);
 await browser.close();
 if (errors.length > 0) throw new Error(errors.join("\n"));
