@@ -254,7 +254,9 @@ Playwright's own image of the same version, which has them.
 
 `npm run media` takes the pictures at the top of this README again, from the
 published site, into `docs/media/`; `npm run media -- fan` takes one.
-`npm run media -- rows` takes the manual's photographs of the controls.
+`npm run media -- rows` takes the manual's photographs of the controls, and
+`npm run media -- preview` the picture a link to the site shows, into
+`web/public/`.
 
 ## Privacy
 

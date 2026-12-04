@@ -9,9 +9,13 @@
 // the twins a desktop's would. And the manual's photographs (docs/manual.md):
 // the row of controls with each of its groups open, as a visitor's pointer
 // opens them, twice as fine as the screen, so that the icons read. Writes the
-// pictures to ../docs/media/.
+// pictures to ../docs/media/. And the picture a link to the site shows where
+// it is shared (docs/decisions.md, decision 109): the fan of twins, wide, as
+// PNG, which every reader of such cards takes, written to ../public/, so that
+// it is published with the site.
 // Run: npm run media [-- <site>] [-- <names>], as "npm run media -- swing fan";
-// "npm run media -- rows" takes the manual's photographs alone.
+// "npm run media -- rows" takes the manual's photographs alone, and
+// "npm run media -- preview" the link's picture.
 
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 
@@ -24,6 +28,8 @@ const SITE =
 /** The pictures asked for by name, or every one. */
 const NAMES = ARGS.filter((arg) => !arg.startsWith("http"));
 const OUT = new URL("../../docs/media/", import.meta.url);
+/** The app's public files, published with the site as they are. */
+const PUBLIC = new URL("../public/", import.meta.url);
 /** A frame of the page's clock, in ms: a 60 Hz screen's, as the fake clock fires them. */
 const FRAME_MS = 16;
 /** An image of the animation lasts two of the page's frames, 32 ms. */
@@ -50,6 +56,11 @@ interface Still {
 
 const HERO: Size = { width: 800, height: 450 };
 const STILL: Size = { width: 600, height: 600 };
+
+/** The picture a link to the site shows (decision 109): twice as wide as tall, the size the cards ask for. */
+const PREVIEW_SIZE: Size = { width: 1280, height: 640 };
+// the fan of 4 096 twins, as its colours part
+const PREVIEW: Still = { name: "preview", query: "?twins=4096", seconds: 6 };
 
 const STILLS: readonly Still[] = [
   // the fan of 4 096 twins, as its colours part
@@ -362,6 +373,22 @@ async function still(
 }
 
 /**
+ * The picture a link to the site shows, as PNG, into the app's public files.
+ * One take differs a little from another, by the twins the machine's workers
+ * carry at each frame.
+ */
+async function preview(
+  browser: Browser,
+  { name, query, seconds }: Still,
+): Promise<void> {
+  const page = await open(browser, query, PREVIEW_SIZE);
+  await run(page, Math.round((1000 * seconds) / FRAME_MS));
+  writeFileSync(new URL(`${name}.png`, PUBLIC), await page.screenshot());
+  console.log(`${name}.png: ${new URL(query, SITE).href}`);
+  await page.close();
+}
+
+/**
  * A photograph of the row of controls: the chain alone at its start, the
  * pointer brought to the button in the corner, which opens the row, then to
  * each icon of `opens` in turn; and the part of the screen the controls take,
@@ -445,5 +472,6 @@ for (const one of STILLS)
 for (const one of ROWS)
   if (asked(one.name) || NAMES.includes("rows"))
     await row(browser, encoder, one);
+if (asked(PREVIEW.name)) await preview(browser, PREVIEW);
 await browser.close();
 if (errors.length > 0) throw new Error(errors.join("\n"));
