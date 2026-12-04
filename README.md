@@ -17,6 +17,13 @@ live — grab the chain anywhere, throw it, and watch the twins it leaves fan
 out in colour. The controls wait behind one small button in a corner; the
 [manual](docs/manual.md) says what each one does.
 
+**Share it:** every view is an address. The address in the browser's bar
+follows each control, `S` saves the moment the chain is in, and `H` and `O`
+hand the link over, through the device's sheet for sharing or as a QR code;
+no server keeps any of it. The manual has
+[views to try](docs/manual.md#views-to-try) and says
+[what a link carries](docs/manual.md#sharing-a-view).
+
 *Português:* Pendulum é um pêndulo de várias massas, uma corrente para agarrar
 e arremessar no navegador: solta, ela deixa milhares de gêmeos, nascidos a um
 fio de distância, que se abrem em leque e mostram o caos. Tudo parte de um
@@ -113,7 +120,7 @@ in [`physics/`](physics/README.md).
 | The main line's time a frame, with 4&nbsp;096 twins | from 6.0 to 1.7 ms, once the workers join the twins' trails into curves | [decision 97](docs/decisions.md#97-the-twins-trails-are-joined-into-curves-where-the-twins-move) |
 | Full garbage collections in 41&nbsp;s, with 4&nbsp;096 twins | from 81 to 3, and late frames from 10 to none, once the workers fill their buffers again | [decision 103](docs/decisions.md#103-a-reports-buffers-go-back-to-its-worker-to-be-filled-again) |
 | The trails drawn anew in another view | within 0.01% of the light of the image kept frame by frame | [decision 68](docs/decisions.md#68-trails-kept-as-curves-behind-the-address) |
-| The tests CI runs | 402 of the oracle, 1&nbsp;000 of the app's units, and 270 in three browser engines | [`ci.yml`](.github/workflows/ci.yml) |
+| The tests CI runs | 402 of the oracle, 1&nbsp;008 of the app's units, and 270 in three browser engines | [`ci.yml`](.github/workflows/ci.yml) |
 
 The frame's times are from a desktop with a graphics card, the energy and the
 evaluation from two cores of a 2020 laptop processor; each decision says how

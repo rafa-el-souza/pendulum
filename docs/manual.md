@@ -13,6 +13,7 @@ row reads from left to right as its table reads from top to bottom.
 - [The trails](#the-trails)
 - [Music](#music)
 - [The screen](#the-screen)
+- [Sharing a view](#sharing-a-view)
 - [The address](#the-address)
 - [Every key](#every-key)
 
@@ -56,7 +57,7 @@ The first two icons act on the whole piece:
 | **Light of the twins and trails**<br>`L` | Puts out the twins and the trails, leaving the chain alone, and lights them again. |
 
 Every value and switch is written in the page's address as it changes, so
-that any view can be shared: see [The address](#the-address).
+that any view can be shared: see [Sharing a view](#sharing-a-view).
 
 ## Time and the start
 
@@ -211,29 +212,51 @@ dance mode moves.
 | **Share this page's address**<br>`H` | Opens the device's own sheet for sharing, with the address of the view as it is; where the device has none, copies the address. |
 | **QR code of this page's address**<br>`O` | Shows the address as a QR code, to open the view on a phone. |
 
+## Sharing a view
+
+Every view of the piece is an address. As a control changes, the address in
+the browser's bar changes with it, so copying it at any moment shares the
+piece as it is set. `H` hands the address to the device's own sheet for
+sharing, and `O` shows it as a QR code, to open the view on a phone.
+
+What a link opens:
+
+- **The controls.** An address carries every value and switch that differs
+  from how the piece opens, and how near the view is. Opened, the chain
+  starts from its start under those controls.
+- **A moment, once saved.** `S` adds the whole screen in a short code after
+  the `#`: every control and switch, whether the piece was paused, which way
+  time ran, and where every rod was and how fast it turned. Opened, the
+  chain is there again, under a title that names the view and the minute it
+  was saved. That part of an address never reaches a server.
+- **Not the twins, nor the trails.** The twins are born again as the link
+  opens, and the trails start empty: neither fits in an address. And even a
+  moment restored exactly parts from the motion it was saved from within
+  seconds, where the motion is chaotic, since every machine steps time in
+  frames of its own. A link shares where a motion starts and how it is
+  drawn, not a recording of it.
+
+### Views to try
+
+Each link opens the piece from its start under the controls it names. Grab
+the chain, change what you like, and the address in the bar is yours to
+share.
+
+- [The chain stands on its head](https://pendulum.rafasouza.dev.br/?shake=1200&n=3&twins=0): three masses over a pivot shaken 1 200 times a second, as Kapitza's pendulum.
+- [A rope](https://pendulum.rafasouza.dev.br/?n=512&twins=0&trail=1): 512 masses, let go from one side.
+- [A normal mode, kept](https://pendulum.rafasouza.dev.br/?mode=3&amplitude=20&n=16): sixteen masses in the paper's third mode, 20° either way: the chain keeps the mode's shape, and its twins stay on it.
+- [The same mode, broken](https://pendulum.rafasouza.dev.br/?mode=3&amplitude=90&n=16): at 90° the shape breaks up, and the twins' fan opens.
+- [The twins held](https://pendulum.rafasouza.dev.br/?fade=3&hold=0.05&twins=4096&twinlines=0): 4 096 twins held within 5 cm of the chain, a blade along the way chaos stretches them.
+- [The twins as dust](https://pendulum.rafasouza.dev.br/?look=1&fade=0&twins=4096): 4 096 twins, each a point of light, left to stay: in some seconds, sparks over the whole disc.
+- [A strobe](https://pendulum.rafasouza.dev.br/?twins=0&lines=0&strobe=4&trail=10): the chain alone, stamped whole at even times, the stamps fading slowly.
+- [A black body's colours](https://pendulum.rafasouza.dev.br/?twins=4096&palette=black-body&white=3): the fan in the colours of a black body, which never turn white.
+- [Tension under Jupiter's gravity](https://pendulum.rafasouza.dev.br/?twins=0&tension=1&n=8&g=24.79&trail=10): eight masses, each rod and its trail in the colour of its tension.
+
 ## The address
 
-The address carries the view. Every value and switch that differs from how
-the piece opens is written in it as it changes, in words a person can read,
-and an address typed by hand opens the same view:
-
-- <https://pendulum.rafasouza.dev.br/?twins=4096>, 4 096 twins;
-- <https://pendulum.rafasouza.dev.br/?twins=0&trail=10>, the chain alone,
-  its trails kept ten seconds;
-- <https://pendulum.rafasouza.dev.br/?twins=0&tension=1&n=3&trail=10>, three
-  masses, each rod in the colour of its tension.
-
-A saved moment (`S`) adds the whole screen in a short code after the `#`:
-every control and switch, whether it was paused, which way time ran, and
-where every rod was and how fast it turned. That part of an address never
-reaches a server.
-
-Copying the address shares the view; so do the device's sheet for sharing
-(`H`) and the QR code (`O`).
-
-The keys follow the piece as it changes, and one may be renamed with its
-control. A saved moment's code is versioned, and every version published
-still opens.
+What the address is made of, for writing one by hand. The keys follow the
+piece as it changes, and one may be renamed with its control. A saved
+moment's code is versioned, and every version published still opens.
 
 ### What each control writes
 
