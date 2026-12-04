@@ -1,6 +1,7 @@
 import { describe, expect, it } from "vitest";
 
 import manual from "../../../docs/manual.md?raw";
+import sharing from "../../../docs/sharing.md?raw";
 import readme from "../../../README.md?raw";
 import { readMusic } from "../core/routes.ts";
 import { SWITCHES } from "./address.ts";
@@ -9,15 +10,23 @@ import { MODES } from "./music.ts";
 import { PARAMETERS } from "./parameters.ts";
 
 // The addresses the documents publish (docs/decisions.md, decision 107): the
-// links of the README and of the manual to a view of the piece, and what the
-// manual says each control writes. Each is read here as the piece reads it,
+// links of the README, the manual and the page on sharing to a view of the
+// piece, and what they say the address takes. Each is read here as the piece reads it,
 // so that a key renamed, or a value taken away, fails until the documents say
 // what the address now takes.
 
 const SITE = "https://pendulum.rafasouza.dev.br/";
-const TEXTS = { "README.md": readme, "docs/manual.md": manual } as const;
+const TEXTS = {
+  "README.md": readme,
+  "docs/manual.md": manual,
+  "docs/sharing.md": sharing,
+} as const;
 type Document = keyof typeof TEXTS;
-const DOCUMENTS: readonly Document[] = ["README.md", "docs/manual.md"];
+const DOCUMENTS: readonly Document[] = [
+  "README.md",
+  "docs/manual.md",
+  "docs/sharing.md",
+];
 
 /**
  * What the address alone can ask (the manual, "Asked of the address alone"),
@@ -138,11 +147,13 @@ describe.each(DOCUMENTS)("%s", (document) => {
   });
 });
 
-describe("the manual", () => {
+describe("the page on sharing", () => {
   it("links to views of the piece", () => {
-    expect(links("docs/manual.md").length).toBeGreaterThan(3);
+    expect(links("docs/sharing.md").length).toBeGreaterThan(3);
   });
+});
 
+describe("the manual", () => {
   it("says what every control and switch writes in the address", () => {
     const missing = [...PARAMETERS, ...SWITCHES]
       .map(({ id }) => id)

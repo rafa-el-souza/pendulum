@@ -20,9 +20,8 @@ out in colour. The controls wait behind one small button in a corner; the
 **Share it:** every view is an address. The address in the browser's bar
 follows each control, `S` saves the moment the chain is in, and `H` and `O`
 hand the link over, through the device's sheet for sharing or as a QR code;
-no server keeps any of it. The manual has
-[views to try](docs/manual.md#views-to-try) and says
-[what a link carries](docs/manual.md#sharing-a-view).
+no server keeps any of it. [Sharing a view](docs/sharing.md) says what a link
+carries and has [views to try](docs/sharing.md#views-to-try).
 
 *Português:* Pendulum é um pêndulo de várias massas, uma corrente para agarrar
 e arremessar no navegador: solta, ela deixa milhares de gêmeos, nascidos a um
@@ -210,7 +209,8 @@ every page in three browser engines, and a secret scan of every commit. On
 |---|---|
 | [`physics/`](physics/README.md) | the check of the paper: the registry, the oracle, the oracle's answers that the browser's physics is tested against, and how to rebuild a local copy of the paper |
 | [`web/`](web/) | the browser app: the registry of pieces, one page per piece, the first piece in `src/chain-in-hand/`, the shared core in `src/core/`, the physics in `src/physics/`, the music's hearing in `src/audio/`, unit tests beside the code and browser tests in `e2e/`, and in `scripts/` the script that draws the site's icon, a frame of the first piece, with its physics, and the one that takes the pictures |
-| [`docs/manual.md`](docs/manual.md) | how to use the first piece: every control, its values and its keys |
+| [`docs/manual.md`](docs/manual.md) | how to use the first piece: every control, its values and its keys, and what the address is made of |
+| [`docs/sharing.md`](docs/sharing.md) | how to share a view of the piece, what a link carries, and views to try |
 | [`docs/decisions.md`](docs/decisions.md) | the decisions, their reasons and evidence, and the open questions |
 | `docs/media/` | the README's pictures and the manual's, taken from the site by `web/scripts/readme-media.ts` |
 | `.github/` | CI and the pull request template |
