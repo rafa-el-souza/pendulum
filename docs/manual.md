@@ -214,7 +214,8 @@ dance mode moves.
 ## The address
 
 The address carries the view. Every value and switch that differs from how
-the piece opens is written in it as it changes, in words a person can read:
+the piece opens is written in it as it changes, in words a person can read,
+and an address typed by hand opens the same view:
 
 - <https://pendulum.rafasouza.dev.br/?twins=4096>, 4 096 twins;
 - <https://pendulum.rafasouza.dev.br/?twins=0&trail=10>, the chain alone,
@@ -229,6 +230,61 @@ reaches a server.
 
 Copying the address shares the view; so do the device's sheet for sharing
 (`H`) and the QR code (`O`).
+
+The keys follow the piece as it changes, and one may be renamed with its
+control. A saved moment's code is versioned, and every version published
+still opens.
+
+### What each control writes
+
+A value the piece opens with is not written.
+
+| Control | In the address |
+|---|---|
+| Light of the twins and trails | `light=0`, put out |
+| Start | `mode=1` to `mode=4`; raised to one side writes nothing |
+| Amplitude of the mode | `amplitude=2` to `amplitude=180`, in degrees |
+| Speed of time | `time=0.1` to `time=4` |
+| Number of masses | `n=1` to `n=512` |
+| Firmness of the hand | `hand=4` · `7` · `12` · `20`, the softest first |
+| Strength of gravity | `g=0` to `g=24.79`, in m/s² |
+| Direction of gravity | `tilt=-165` to `tilt=180`, in degrees |
+| Shake of the pivot | `shake=800` · `1200` · `1600`, in hertz |
+| Colours of the tension | `tension=1`, and the palette by its name, as `scale=soap-film` |
+| What of the chain is drawn | `chain=1` rods · `chain=2` masses · `chain=3` none |
+| Number of twins | `twins=0` · `64` · `4096` |
+| How far apart the twins are born | `spread=1e-9` to `spread=0.1`, in radians across the fan, then `0.26` · `0.79` · `1.57` · `3.14` · `6.28` round the pivot |
+| Life of the twins | `fade=0` stay · `fade=3` held · `fade=4` leashed |
+| How near the twins are held | `hold=0.05` to `hold=0.4`, in metres |
+| Look of the twins | `look=1`, dust |
+| Colours of the twins | the palette by its name, as `palette=black-body` |
+| When dense light turns white | `white=0` at once · `1` late · `3` never |
+| How long the trails last | `trail=0` off · `0.5` · `1` · `10`, in seconds · `100` mark · `600` stays |
+| The chain's lines | `lines=0` off · `2` masses · `3` rods · `4` whole |
+| The chain's strobe | `strobe=1` tip · `2` masses · `3` rods · `4` whole |
+| The twins' lines | `twinlines=0`, off |
+| The twins' strobe | `twinstrobe=1` tips · `2` masses · `3` rods · `4` whole |
+| The light of a layer | `lineslight=`, `strobelight=`, `twinlineslight=` and `twinstrobelight=`, each from `0.25` to `4` |
+| What the music does | the mode by its name, as `music=speaker`; twin hue is `twinhue` |
+| How strongly the music acts | `strength=1` to `strength=5` |
+| The dance | `figure=`, `place=`, `lead=`, `beats=`, `feel=`, `size=`, `center=`, `pulse=`, `grab=`, `grip=`, `slack=`, `toss=`, `vary=` and `showhand=1`; figures in turn are joined, as `figure=swing-circle` |
+| Zoom, and where the view looks | `zoom=8&at=0.12,-0.85`: how near, and the point it looks at |
+| Colour of the ground | `ground=1` to `ground=10`, in the control's order |
+| The sketch's light | `sketch=1` |
+
+### Asked of the address alone
+
+These have no control: they are for trying the piece and for measuring it.
+
+| In the address | What it asks |
+|---|---|
+| `trails=layers` | The trails as one image carried from view to view, as they were before they were kept as curves. |
+| `keep=3` | How many times as many curves the trails keep, from 1 to 20; 10 without it. |
+| `stretch=2` | How many times light older than the curves may be stretched as the view comes nearer before it is hidden, from 1 to 64; 1.25 without it. |
+| `fps=1` | A meter of the frames. |
+| `perf=1` | A recorder: after a warm-up it records where each frame's time goes and saves the record as a file on the device. `perfwarm=` and `perfspan=` set its seconds, `perflabel=` a word for its file. |
+| `wait=200` | How long a finger waits before it grabs the chain, in milliseconds, up to a second; `wait=200,16` sets too how many pixels it may move meanwhile. |
+| `count=0` | Stops counting this device's visits; `count=1` counts it again ([Privacy](../README.md#privacy)). |
 
 ## Every key
 
