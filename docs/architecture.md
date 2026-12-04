@@ -29,23 +29,23 @@ flowchart TB
   bar(["the address bar"])
 
   subgraph page["The page's main line"]
-    input["the hand, the wheel, the keys, the row<br/>main.ts · row.ts"]
-    settings["events and settings<br/>settings.ts · address.ts"]
-    music["what the music says<br/>audio/signals.ts · core/routes.ts"]
-    motion["the chain's motion<br/>motion.ts · physics/"]
-    twins["the twins' frame<br/>twins.ts · core/twin-workers.ts"]
-    drawing["the drawing and the trails<br/>drawing.ts · core/trails.ts · core/sharp.ts"]
+    input["hand, keys, row<br/>main.ts · row.ts"]
+    settings["events, settings<br/>settings.ts<br/>address.ts"]
+    music["the music heard<br/>audio/signals.ts<br/>core/routes.ts"]
+    motion["the chain<br/>motion.ts<br/>physics/"]
+    twins["the twins<br/>twins.ts<br/>twin-workers.ts"]
+    drawing["drawing, trails<br/>drawing.ts<br/>core/trails.ts<br/>core/sharp.ts"]
   end
 
   subgraph workers["Workers, one for each core but one"]
-    share["a share of the twins<br/>core/twin-share.ts"]
+    share["a share of twins<br/>twin-share.ts"]
   end
 
   subgraph audio["The browser's audio line"]
     beat["the beat clock<br/>audio/beat.ts"]
   end
 
-  card(["the graphics card, by WebGL2"])
+  card(["the graphics card<br/>WebGL2"])
 
   input --> settings
   settings <--> bar
@@ -56,7 +56,7 @@ flowchart TB
   motion -- "a record of the frame" --> drawing
   motion -- "the frame to follow" --> twins
   twins -- "a command a frame" --> share
-  share -- "a report: places, tips, curves" --> twins
+  share -- "a report" --> twins
   twins --> drawing
   drawing --> card
 ```
