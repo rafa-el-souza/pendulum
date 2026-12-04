@@ -119,11 +119,13 @@ in [`physics/`](physics/README.md).
 | The main line's time a frame, with 4&nbsp;096 twins | from 6.0 to 1.7 ms, once the workers join the twins' trails into curves | [decision 97](docs/decisions.md#97-the-twins-trails-are-joined-into-curves-where-the-twins-move) |
 | Full garbage collections in 41&nbsp;s, with 4&nbsp;096 twins | from 81 to 3, and late frames from 10 to none, once the workers fill their buffers again | [decision 103](docs/decisions.md#103-a-reports-buffers-go-back-to-its-worker-to-be-filled-again) |
 | The trails drawn anew in another view | within 0.01% of the light of the image kept frame by frame | [decision 68](docs/decisions.md#68-trails-kept-as-curves-behind-the-address) |
-| The tests CI runs | 402 of the oracle, 1&nbsp;008 of the app's units, and 270 in three browser engines | [`ci.yml`](.github/workflows/ci.yml) |
+| The tests CI runs | 402 of the oracle, 1&nbsp;014 of the app's units, and 270 in three browser engines | [`ci.yml`](.github/workflows/ci.yml) |
 
 The frame's times are from a desktop with a graphics card, the energy and the
 evaluation from two cores of a 2020 laptop processor; each decision says how
 its number was taken. The tests are counted as of December 2026.
+[Performance, measured](docs/performance.md) has what held the frames back,
+what each change gave, and how to record a frame's time on any device.
 
 ## A tour of the code: one frame
 
@@ -180,6 +182,8 @@ The ids in those files are entries elsewhere: `decision 51` in
 [`docs/decisions.md`](docs/decisions.md), and `EQ-38`, `TX-3` and `PH-4` in
 the registry of the paper's equations,
 [`physics/equations.yaml`](physics/equations.yaml).
+[How the piece is made](docs/architecture.md) goes one level further: where
+the code runs, a frame in order, and what every module holds.
 
 ## How it is built
 
@@ -211,7 +215,9 @@ every page in three browser engines, and a secret scan of every commit. On
 | [`web/`](web/) | the browser app: the registry of pieces, one page per piece, the first piece in `src/chain-in-hand/`, the shared core in `src/core/`, the physics in `src/physics/`, the music's hearing in `src/audio/`, unit tests beside the code and browser tests in `e2e/`, and in `scripts/` the script that draws the site's icon, a frame of the first piece, with its physics, and the one that takes the pictures |
 | [`docs/manual.md`](docs/manual.md) | how to use the first piece: every control, its values and its keys, and what the address is made of |
 | [`docs/sharing.md`](docs/sharing.md) | how to share a view of the piece, what a link carries, and views to try |
-| [`docs/decisions.md`](docs/decisions.md) | the decisions, their reasons and evidence, and the open questions |
+| [`docs/architecture.md`](docs/architecture.md) | how the piece is made: where its code runs, one frame in order, and what every module holds |
+| [`docs/performance.md`](docs/performance.md) | what a frame has to fit, how to measure it on a device, and what each change to speed it up gave |
+| [`docs/decisions.md`](docs/decisions.md) | the decisions, indexed by theme, with their reasons and evidence, and the open questions |
 | `docs/media/` | the README's pictures and the manual's, taken from the site by `web/scripts/readme-media.ts` |
 | `.github/` | CI and the pull request template |
 | `.githooks/` | the pre-commit secret scan |

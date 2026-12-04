@@ -1,6 +1,8 @@
 import { describe, expect, it } from "vitest";
 
+import architecture from "../../../docs/architecture.md?raw";
 import manual from "../../../docs/manual.md?raw";
+import performance from "../../../docs/performance.md?raw";
 import sharing from "../../../docs/sharing.md?raw";
 import readme from "../../../README.md?raw";
 import { readMusic } from "../core/routes.ts";
@@ -10,8 +12,8 @@ import { MODES } from "./music.ts";
 import { PARAMETERS } from "./parameters.ts";
 
 // The addresses the documents publish (docs/decisions.md, decision 107): the
-// links of the README, the manual and the page on sharing to a view of the
-// piece, and what they say the address takes. Each is read here as the piece reads it,
+// links of the README and of the pages of docs/ to a view of the piece, and
+// what they say the address takes. Each is read here as the piece reads it,
 // so that a key renamed, or a value taken away, fails until the documents say
 // what the address now takes.
 
@@ -20,12 +22,16 @@ const TEXTS = {
   "README.md": readme,
   "docs/manual.md": manual,
   "docs/sharing.md": sharing,
+  "docs/architecture.md": architecture,
+  "docs/performance.md": performance,
 } as const;
 type Document = keyof typeof TEXTS;
 const DOCUMENTS: readonly Document[] = [
   "README.md",
   "docs/manual.md",
   "docs/sharing.md",
+  "docs/architecture.md",
+  "docs/performance.md",
 ];
 
 /**
