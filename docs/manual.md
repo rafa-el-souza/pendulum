@@ -268,8 +268,8 @@ These have no control: they are for trying the piece and for measuring it.
 | `trails=layers` | The trails as one image carried from view to view, as they were before they were kept as curves. |
 | `keep=3` | How many times as many curves the trails keep, from 1 to 20; 10 without it. |
 | `stretch=2` | How many times light older than the curves may be stretched as the view comes nearer before it is hidden, from 1 to 64; 1.25 without it. |
-| `fps=1` | A meter of the frames. |
-| `perf=1` | A recorder: after a warm-up it records where each frame's time goes and saves the record as a file on the device. `perfwarm=` and `perfspan=` set its seconds, `perflabel=` a word for its file. |
+| `fps=1` | A meter of the frames ([Performance, measured](performance.md#measuring-on-a-device)). |
+| `perf=1` | A recorder: after a warm-up it records where each frame's time goes and saves the record as a file on the device. `perfwarm=` and `perfspan=` set its seconds, `perflabel=` a word for its file ([The recorder](performance.md#the-recorder)). |
 | `wait=200` | How long a finger waits before it grabs the chain, in milliseconds, up to a second; `wait=200,16` sets too how many pixels it may move meanwhile. |
 | `count=0` | Stops counting this device's visits; `count=1` counts it again ([Privacy](../README.md#privacy)). |
 
