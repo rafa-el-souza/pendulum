@@ -1,0 +1,60 @@
+# Dependency updates, once a month, in few pull requests: the web app's
+# packages, the oracle's Python packages and the workflows' actions
+# (docs/decisions.md, decision 109). Each kind comes grouped in one pull
+# request, and a major version is never proposed: moving to one is a decision
+# of its own. The cooldown lets a new release age a week before it is
+# proposed, so that a hijacked publish is likelier to be pulled before it
+# reaches this repository. CI decides each pull request, as it does any other.
+version: 2
+updates:
+  - package-ecosystem: npm
+    directory: "/web"
+    schedule:
+      interval: monthly
+    cooldown:
+      default-days: 7
+    open-pull-requests-limit: 5
+    groups:
+      web-minor-and-patch:
+        update-types: [minor, patch]
+    ignore:
+      - dependency-name: "*"
+        update-types: ["version-update:semver-major"]
+      # Playwright's version is also the tag of the image CI runs the browser
+      # tests in (decision 60): the two change together, by hand.
+      - dependency-name: "@playwright/test"
+      # typescript-eslint accepts TypeScript 6.0 at most; lift this when its
+      # range moves.
+      - dependency-name: typescript
+        update-types: ["version-update:semver-minor"]
+
+  # The oracle's packages, locked in uv.lock. An update that changes a number
+  # the oracle writes shows in the fixtures' tests.
+  - package-ecosystem: uv
+    directory: "/physics/oracle"
+    schedule:
+      interval: monthly
+    cooldown:
+      default-days: 7
+    open-pull-requests-limit: 5
+    groups:
+      oracle-minor-and-patch:
+        update-types: [minor, patch]
+    ignore:
+      - dependency-name: "*"
+        update-types: ["version-update:semver-major"]
+
+  # The workflows' actions, pinned by commit.
+  - package-ecosystem: github-actions
+    directory: "/"
+    schedule:
+      interval: monthly
+    cooldown:
+      default-days: 7
+    open-pull-requests-limit: 5
+    groups:
+      github-actions:
+        patterns: ["*"]
+    ignore:
+      - dependency-name: "*"
+        update-types: ["version-update:semver-major"]
