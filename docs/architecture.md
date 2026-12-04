@@ -31,7 +31,7 @@ flowchart TB
   subgraph page["The page's main line"]
     input["hand, keys, row<br/>main.ts · row.ts"]
     settings["events, settings<br/>settings.ts<br/>address.ts"]
-    music["the music heard<br/>audio/signals.ts<br/>core/routes.ts"]
+    music["the hearing<br/>audio/signals.ts<br/>core/routes.ts"]
     motion["the chain<br/>motion.ts<br/>physics/"]
     twins["the twins<br/>twins.ts<br/>twin-workers.ts"]
     drawing["drawing, trails<br/>drawing.ts<br/>core/trails.ts<br/>core/sharp.ts"]
@@ -45,7 +45,7 @@ flowchart TB
     beat["the beat clock<br/>audio/beat.ts"]
   end
 
-  card(["the graphics card<br/>WebGL2"])
+  card(["graphics card<br/>WebGL2"])
 
   input --> settings
   settings <--> bar
